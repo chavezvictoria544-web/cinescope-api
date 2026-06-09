@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Detalles de la serie seleccionada en CineScope." />
+  <title>Detalles | CineScope</title>
+
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+  <script src="./js/details.js" defer></script>
+</head>
+<body>
+  <header class="header header--small">
+    <nav class="nav" aria-label="Navegación principal">
+      <h1 class="logo">CineScope</h1>
+      <a href="index.html" class="nav__link">Volver al inicio</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section id="showDetails" class="details" aria-labelledby="detailsTitle">
+      <h2 id="detailsTitle">Detalles de la serie</h2>
+      <div id="detailsContent"></div>
+    </section>
+
+    <section class="episodes-section" aria-labelledby="episodesTitle">
+      <h2 id="episodesTitle">Episodios</h2>
+      <div id="episodes" class="episodes"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Información obtenida desde TVmaze API.</p>
+  </footer>
+</body>
+</html>

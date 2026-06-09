@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CineScope - Busca información de series usando la API de TVmaze." />
+  <title>CineScope | Series y TV</title>
+
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Axios -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+
+  <!-- JavaScript propio -->
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="Navegación principal">
+      <h1 class="logo">CineScope</h1>
+      <a href="index.html" class="nav__link">Inicio</a>
+    </nav>
+
+    <section class="hero">
+      <h2>Encuentra información de tus series favoritas</h2>
+      <p>Busca series, revisa su rating, género, idioma y detalles importantes.</p>
+
+      <form id="searchForm" class="search" aria-label="Formulario de búsqueda">
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Busca una serie, ejemplo: Friends" 
+          aria-label="Buscar serie"
+          required
+        />
+        <button type="submit">Buscar</button>
+      </form>
+    </section>
+  </header>
+
+  <main class="main">
+    <section class="results-section" aria-labelledby="resultsTitle">
+      <h2 id="resultsTitle">Resultados</h2>
+
+      <div id="message" class="message"></div>
+
+      <div id="results" class="cards"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Proyecto académico usando TVmaze API, Axios, Vanilla JS y SASS.</p>
+  </footer>
+</body>
+</html>
